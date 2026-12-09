@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="d">hii dhanya</h1>
+    <p class="title">welcome to csbs</p>    
+    <p class="title">mern stack internship</p>
+    <h3 class="csbs">kavisri</h3>
+    <h3 class="csbs">dhanya</h3>
+    <h3 class="csbs">manova</h3>
+    <h3 class="csbs">shera</h3>
+    <h3 class="csbs">aswatha</h3>
+    <button id="btn">click</button>
+    <h4 id="h">button color changed</h4>
+    <button id="btn1">click</button>
+    <h5 id="text"></h5>
+</body>
+<script>
+    /*document.getElementById("d").style.color="red";
+    let elements=document.getElementsByClassName("title")
+    for(let i=0;i<elements.length;i++){
+        elements[i].style.backgroundColor="blue"
+        elements[i].style.fontFamily="ALGERIAN"
+
+    }
+    document.getElementsByTagName("p").style.fontSize="100px"
+    let ele=document.querySelector("h3")
+    for(let i=0;i<ele.length;i++){
+        ele[i].style.fontFamily="ALGERIAN"
+    }*/
+    let button=document.getElementById("btn")
+    button.addEventListener("click",()=>{
+        document.getElementById("h").style.color="red"
+    })
+
+    let button1=document.getElementById("btn1")
+    button1.addEventListener("dblclick",()=>{
+        document.getElementById("text").innerHTML="Button dbl"
+    })
+
+</script>
+</html>
