@@ -1,7 +1,7 @@
 import axios from "axios";
-const API_URL = `${import.meta.env.VITE_API_URL}/api/students`;
 
-
+const BASE_URL = import.meta.env.VITE_API_URL.replace(/\/+$/, "");
+const API_URL = `${BASE_URL}/api/students`;
 //GET-Get all students
 export const getStudents = async () => {
     const response = await axios.get(API_URL, { withCredentials: true });
